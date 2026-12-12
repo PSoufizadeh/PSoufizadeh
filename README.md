@@ -21,11 +21,13 @@
 
 About
 
-I’m a veterinarian (DVM, University of Tehran) and data scientist studying how routine clinical information can help predict diagnostic findings in dogs and cats.
+I am a veterinarian and data scientist working at the intersection of clinical medicine, artificial intelligence and digital transformation.
 
-My central question is how much blood tests add to what we can already predict from age, species, body weight and presenting complaints. I use imaging findings as outcomes and evaluate how well models perform on new cases.
+My research focuses on developing statistical and machine-learning models that translate routinely collected clinical data into interpretable tools for clinical prediction and decision-making, with particular interest in the independent predictive value of routine diagnostic information.
 
-As Head of AI & Digital, I also work on demand forecasting, business planning and digital transformation in industry.
+Alongside my academic research, I serve as Head of AI & Digital in industry, focusing on applied AI, data-driven business planning and digital transformation.
+
+I also explore emerging AI technologies through experimental projects in multi-agent systems, intelligent workflow automation and healthcare operations.
 
 <div align="center">
 
@@ -35,9 +37,41 @@ As Head of AI & Digital, I also work on demand forecasting, business planning an
 
 </div>
 
-Research interests
+Research Focus
 
-Clinical prediction · Interpretable machine learning · Veterinary imaging · Biostatistics · One Health
+How much clinically useful information can we extract from routine clinical data beyond conventional interpretation and baseline predictors?
+
+Research Domain
+
+Areas of Interest
+
+Clinical Data Science
+
+Clinical prediction modelling, routine laboratory data and diagnostic decision-making
+
+Healthcare AI
+
+Interpretable machine learning, clinical decision support and One Health
+
+Medical Imaging
+
+Computer vision, CT imaging, ultrasonography and quantitative morphometry
+
+Biostatistics
+
+Exploratory analysis, model calibration, discrimination, internal validation and clinical utility
+
+Precision Livestock Farming
+
+Data-driven animal health monitoring, welfare assessment and routine farm data analysis
+
+Applied AI
+
+Industrial forecasting, AI implementation and digital transformation
+
+Agentic AI — Exploratory
+
+Multi-agent orchestration, intelligent workflow automation and healthcare operations
 
 Selected Projects
 
@@ -73,11 +107,17 @@ Exploratory analysis of CT-derived renal morphology and volumetry, including dat
 
 View
 
-Research collaboration
+Bovine Leukemia Virus (BLV) Status Classification
 
-Bovine leukemia virus (BLV) status classification
+Classification of BLV-related disease status using BoLA-DRB3 alleles and cellular immune markers. My contribution involved conceptualization and methodological consultation. Original code by @arefafzali.
 
-We examined whether BoLA-DRB3 alleles and cellular immune markers could help classify BLV-related disease status in cattle. I helped frame the research question and advised the team on machine learning methodology. @arefafzali developed the original random forest and neural network implementations.
+View
+
+Related research articles:
+
+Veterinary IVDD Detection — DOI: 10.1111/vru.70161
+
+Veterinary Renal Morphometry — DOI: 10.1111/vru.70287
 
 Industrial AI & Digital Transformation
 
@@ -123,17 +163,17 @@ An experimental multi-agent workflow architecture exploring conversational orche
 
 View
 
-I used ChatGPT extensively for workflow design, code generation and debugging. This prototype is a learning project.
+Development disclosure: This ongoing side project was developed as a hands-on learning and experimentation initiative, with extensive assistance from OpenAI ChatGPT in workflow design, code generation, refinement and troubleshooting. It is not presented as independently developed or production-ready software.
 
 Scientific Publications
 
-Accepted for publication
+Clinical Data Science & Artificial Intelligence
 
 A Machine Learning-Assisted Framework for Predicting Bovine Leukemia Virus Disease Progression Through BoLA-DRB3 Alleles and Cellular Immune Markers
 
-Advances in Virology · Co-author
+Advances in Virology — Accepted for publication
 
-Clinical Data Science & Artificial Intelligence
+
 
 01 — Deep Learning for Diagnosis of Disc Herniation in Small Animals: A CNN-Based Approach Using CT Imaging
 
@@ -264,9 +304,6 @@ Institute of Biomedical Research, University of Tehran
 
 Technical Expertise
 
-<details>
-<summary><b>Methods and tools</b></summary>
-
 Machine Learning & Statistical Modelling
 
 Clinical prediction modelling · Penalised regression · Gradient boosting · Ensemble learning · Association rule mining · Convolutional neural networks · Classification and regression
@@ -327,8 +364,6 @@ Version Control & Development
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
 
-</details>
-
 Academic Service
 
 <details>
@@ -359,11 +394,13 @@ Veterinary Medicine and Science — Wiley
 
 </details>
 
-Research collaboration enquiries
+Research Collaboration
 
-I welcome collaborations on the predictive value of routine laboratory tests, veterinary imaging and external validation of clinical models.
+I welcome academic and professional collaborations in clinical data science, healthcare AI, veterinary medicine, One Health and applied artificial intelligence.
 
-Data access — My public repositories exclude confidential clinical records, private farm datasets and proprietary business data.
+My primary research interest is the development of interpretable and clinically meaningful predictive models from routinely collected diagnostic and clinical information.
+
+Research integrity and confidentiality: Public repositories contain selected research and technical implementations. Confidential clinical and farm datasets, unpublished research findings, trained model artifacts and proprietary commercial information are intentionally excluded where applicable. Exploratory projects are not presented as clinically validated or production-ready systems. AI-assisted development is disclosed where relevant. Please contact me for further information.
 
 <div align="center">
 

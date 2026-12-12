@@ -65,11 +65,13 @@ I also explore emerging AI technologies through experimental projects in multi-a
 | **Veterinary AUS Prediction** | Interpretable clinical prediction models for abdominal ultrasonographic findings. | [View](https://github.com/PSoufizadeh/veterinary-aus-prediction) |
 | **Veterinary Renal Prediction** | Machine learning-based prediction of renal morphology from hematology and demographic features. | [View](https://github.com/PSoufizadeh/veterinary-renal-prediction) |
 | **Veterinary Renal Morphometry — EDA** | Exploratory analysis of CT-derived renal morphology and volumetry, including data profiling and Predictive Power Score analysis. | [View](https://github.com/PSoufizadeh/veterinary-renal-morphometry-eda) |
+| **BLV Progression Prediction** | Machine learning-assisted classification of bovine leukemia virus disease status using BoLA-DRB3 alleles and cellular immune markers. Research collaboration involving conceptualization and methodological consultation. Original implementation by [@arefafzali](https://github.com/arefafzali). | [View](https://github.com/PSoufizadeh/BLV-Progression-Prediction) |
 
 **Related research articles:**
 
 - Veterinary IVDD Detection — [DOI: 10.1111/vru.70161](https://doi.org/10.1111/vru.70161)
 - Veterinary Renal Morphometry — [DOI: 10.1111/vru.70287](https://doi.org/10.1111/vru.70287)
+- BLV Progression Prediction — *Advances in Virology* (Accepted for publication)
 
 ### Industrial AI & Digital Transformation
 
@@ -99,7 +101,15 @@ The lameness project represents an early-stage feasibility investigation rather 
 
 ### Clinical Data Science & Artificial Intelligence
 
-**01 — Deep Learning for Diagnosis of Disc Herniation in Small Animals: A CNN-Based Approach Using CT Imaging**
+**01 — A Machine Learning-Assisted Framework for Predicting Bovine Leukemia Virus Disease Progression Through BoLA-DRB3 Alleles and Cellular Immune Markers**
+
+Bashizade, M., Nikbakht Brujeni, G., Afzali, A., **Soufizadeh, P.**, & Akbarein, H.
+
+*Advances in Virology*
+
+[![Status](https://img.shields.io/badge/Status-Accepted_for_Publication-087F8C?style=flat-square)](https://github.com/PSoufizadeh/BLV-Progression-Prediction)
+
+**02 — Deep Learning for Diagnosis of Disc Herniation in Small Animals: A CNN-Based Approach Using CT Imaging**
 
 **Soufizadeh, P.**, et al. (2026)
 
@@ -107,7 +117,7 @@ The lameness project represents an early-stage feasibility investigation rather 
 
 [![DOI](https://img.shields.io/badge/DOI-10.1111%2Fvru.70161-087F8C?style=flat-square)](https://doi.org/10.1111/vru.70161)
 
-**02 — Quantitative Evaluation of Renal Morphology and Volumetry in Healthy Dogs and Cats Using CT and Advanced Statistical Models**
+**03 — Quantitative Evaluation of Renal Morphology and Volumetry in Healthy Dogs and Cats Using CT and Advanced Statistical Models**
 
 Modarres Tonekabony, S. H., **Soufizadeh, P.**, & Molazem, M. (2026)
 
@@ -115,7 +125,7 @@ Modarres Tonekabony, S. H., **Soufizadeh, P.**, & Molazem, M. (2026)
 
 [![DOI](https://img.shields.io/badge/DOI-10.1111%2Fvru.70287-087F8C?style=flat-square)](https://doi.org/10.1111/vru.70287)
 
-**03 — Applications and Considerations of Artificial Intelligence in Veterinary Sciences: A Narrative Review**
+**04 — Applications and Considerations of Artificial Intelligence in Veterinary Sciences: A Narrative Review**
 
 Akbarein, H., Taaghi, M. H., Mohebbi, M., & **Soufizadeh, P.** (2025)
 
@@ -123,7 +133,7 @@ Akbarein, H., Taaghi, M. H., Mohebbi, M., & **Soufizadeh, P.** (2025)
 
 [![DOI](https://img.shields.io/badge/DOI-10.1002%2Fvms3.70315-087F8C?style=flat-square)](https://doi.org/10.1002/vms3.70315)
 
-**04 — An Overview of Artificial Intelligence Applications in Prediction and Diagnosis of Diseases Occurrence in Veterinary Medicine: Challenges and Techniques**
+**05 — An Overview of Artificial Intelligence Applications in Prediction and Diagnosis of Diseases Occurrence in Veterinary Medicine: Challenges and Techniques**
 
 Bashizadeh, M., **Soufizadeh, P.**, et al. (2024)
 

@@ -19,15 +19,13 @@
 
 </div>
 
-## About
+About
 
-I am a veterinarian and data scientist working at the intersection of **clinical medicine, artificial intelligence and digital transformation**.
+I’m a veterinarian (DVM, University of Tehran) and data scientist studying how routine clinical information can help predict diagnostic findings in dogs and cats.
 
-My research focuses on developing statistical and machine-learning models that translate routinely collected clinical data into interpretable tools for clinical prediction and decision-making, with particular interest in the independent predictive value of routine diagnostic information.
+My central question is how much blood tests add to what we can already predict from age, species, body weight and presenting complaints. I use imaging findings as outcomes and evaluate how well models perform on new cases.
 
-Alongside my academic research, I serve as Head of AI & Digital in industry, focusing on applied AI, data-driven business planning and digital transformation.
-
-I also explore emerging AI technologies through experimental projects in multi-agent systems, intelligent workflow automation and healthcare operations.
+As Head of AI & Digital, I also work on demand forecasting, business planning and digital transformation in industry.
 
 <div align="center">
 
@@ -37,173 +35,261 @@ I also explore emerging AI technologies through experimental projects in multi-a
 
 </div>
 
----
+Research interests
 
-## Research Focus
+Clinical prediction · Interpretable machine learning · Veterinary imaging · Biostatistics · One Health
 
-> How much clinically useful information can we extract from routine clinical data beyond conventional interpretation and baseline predictors?
+Selected Projects
 
-| Research Domain | Areas of Interest |
-|:---|:---|
-| **Clinical Data Science** | Clinical prediction modelling, routine laboratory data and diagnostic decision-making |
-| **Healthcare AI** | Interpretable machine learning, clinical decision support and One Health |
-| **Medical Imaging** | Computer vision, CT imaging, ultrasonography and quantitative morphometry |
-| **Biostatistics** | Exploratory analysis, model calibration, discrimination, internal validation and clinical utility |
-| **Precision Livestock Farming** | Data-driven animal health monitoring, welfare assessment and routine farm data analysis |
-| **Applied AI** | Industrial forecasting, AI implementation and digital transformation |
-| **Agentic AI — Exploratory** | Multi-agent orchestration, intelligent workflow automation and healthcare operations |
+Healthcare & Clinical Research
 
----
+Project
 
-## Selected Projects
+Description
 
-### Healthcare & Clinical Research
+Repository
 
-| Project | Description | Repository |
-|:---|:---|:---:|
-| **Veterinary IVDD Detection** | Deep learning for the detection of intervertebral disc herniation from CT images. | [View](https://github.com/PSoufizadeh/veterinary-ivdd-detection) |
-| **Veterinary AUS Prediction** | Interpretable clinical prediction models for abdominal ultrasonographic findings. | [View](https://github.com/PSoufizadeh/veterinary-aus-prediction) |
-| **Veterinary Renal Prediction** | Machine learning-based prediction of renal morphology from hematology and demographic features. | [View](https://github.com/PSoufizadeh/veterinary-renal-prediction) |
-| **Veterinary Renal Morphometry — EDA** | Exploratory analysis of CT-derived renal morphology and volumetry, including data profiling and Predictive Power Score analysis. | [View](https://github.com/PSoufizadeh/veterinary-renal-morphometry-eda) |
+Veterinary IVDD Detection
 
-**Related research articles:**
+Deep learning for the detection of intervertebral disc herniation from CT images.
 
-- Veterinary IVDD Detection — [DOI: 10.1111/vru.70161](https://doi.org/10.1111/vru.70161)
-- Veterinary Renal Morphometry — [DOI: 10.1111/vru.70287](https://doi.org/10.1111/vru.70287)
+View
 
-### Industrial AI & Digital Transformation
+Veterinary AUS Prediction
 
-| Project | Description | Repository |
-|:---|:---|:---:|
-| **FMCG Demand Forecasting** | SKU-level and hierarchical demand forecasting, time-series clustering and ensemble model selection, incorporating Gregorian and Hijri calendar features. | [View](https://github.com/PSoufizadeh/fmcg-demand-forecasting) |
+Interpretable clinical prediction models for abdominal ultrasonographic findings.
 
-### Exploratory Research & Pilot Projects
+View
 
-| Project | Description | Repository |
-|:---|:---|:---:|
-| **Dairy Cattle Lameness Prediction** | An exploratory machine learning pilot investigating whether lameness scores can be estimated from routinely collected dairy farm records. | [View](https://github.com/PSoufizadeh/dairy-lameness-prediction) |
+Veterinary Renal Prediction
+
+Machine learning-based prediction of renal morphology from hematology and demographic features.
+
+View
+
+Veterinary Renal Morphometry — EDA
+
+Exploratory analysis of CT-derived renal morphology and volumetry, including data profiling and Predictive Power Score analysis.
+
+View
+
+Research collaboration
+
+Bovine leukemia virus (BLV) status classification
+
+We examined whether BoLA-DRB3 alleles and cellular immune markers could help classify BLV-related disease status in cattle. I helped frame the research question and advised the team on machine learning methodology. @arefafzali developed the original random forest and neural network implementations.
+
+Industrial AI & Digital Transformation
+
+Project
+
+Description
+
+Repository
+
+FMCG Demand Forecasting
+
+SKU-level and hierarchical demand forecasting, time-series clustering and ensemble model selection, incorporating Gregorian and Hijri calendar features.
+
+View
+
+Exploratory Research & Pilot Projects
+
+Project
+
+Description
+
+Repository
+
+Dairy Cattle Lameness Prediction
+
+An exploratory machine learning pilot investigating whether lameness scores can be estimated from routinely collected dairy farm records.
+
+View
 
 The lameness project represents an early-stage feasibility investigation rather than a validated predictive model. Research data and experimental results are excluded.
 
-### Agentic AI & Experimental Projects
+Agentic AI & Experimental Projects
 
-| Project | Description | Repository |
-|:---|:---|:---:|
-| **Clinic Call Center Swarm** | An experimental multi-agent workflow architecture exploring conversational orchestration, appointment management, knowledge retrieval and human handoff in clinic operations. | [View](https://github.com/PSoufizadeh/clinic-call-center-swarm) |
+Project
 
-**Development disclosure:** This ongoing side project was developed as a hands-on learning and experimentation initiative, with extensive assistance from OpenAI ChatGPT in workflow design, code generation, refinement and troubleshooting. It is not presented as independently developed or production-ready software.
+Description
 
----
+Repository
 
-## Scientific Publications
+Clinic Call Center Swarm
 
-### Clinical Data Science & Artificial Intelligence
+An experimental multi-agent workflow architecture exploring conversational orchestration, appointment management, knowledge retrieval and human handoff in clinic operations.
 
-**01 — Deep Learning for Diagnosis of Disc Herniation in Small Animals: A CNN-Based Approach Using CT Imaging**
+View
 
-**Soufizadeh, P.**, et al. (2026)
+I used ChatGPT extensively for workflow design, code generation and debugging. This prototype is a learning project.
 
-*Veterinary Radiology & Ultrasound*
+Scientific Publications
 
-[![DOI](https://img.shields.io/badge/DOI-10.1111%2Fvru.70161-087F8C?style=flat-square)](https://doi.org/10.1111/vru.70161)
+Accepted for publication
 
-**02 — Quantitative Evaluation of Renal Morphology and Volumetry in Healthy Dogs and Cats Using CT and Advanced Statistical Models**
+A Machine Learning-Assisted Framework for Predicting Bovine Leukemia Virus Disease Progression Through BoLA-DRB3 Alleles and Cellular Immune Markers
 
-Modarres Tonekabony, S. H., **Soufizadeh, P.**, & Molazem, M. (2026)
+Advances in Virology · Co-author
 
-*Veterinary Radiology & Ultrasound*
+Clinical Data Science & Artificial Intelligence
 
-[![DOI](https://img.shields.io/badge/DOI-10.1111%2Fvru.70287-087F8C?style=flat-square)](https://doi.org/10.1111/vru.70287)
+01 — Deep Learning for Diagnosis of Disc Herniation in Small Animals: A CNN-Based Approach Using CT Imaging
 
-**03 — Applications and Considerations of Artificial Intelligence in Veterinary Sciences: A Narrative Review**
+Soufizadeh, P., et al. (2026)
 
-Akbarein, H., Taaghi, M. H., Mohebbi, M., & **Soufizadeh, P.** (2025)
+Veterinary Radiology & Ultrasound
 
-*Veterinary Medicine and Science*
 
-[![DOI](https://img.shields.io/badge/DOI-10.1002%2Fvms3.70315-087F8C?style=flat-square)](https://doi.org/10.1002/vms3.70315)
 
-**04 — An Overview of Artificial Intelligence Applications in Prediction and Diagnosis of Diseases Occurrence in Veterinary Medicine: Challenges and Techniques**
+02 — Quantitative Evaluation of Renal Morphology and Volumetry in Healthy Dogs and Cats Using CT and Advanced Statistical Models
 
-Bashizadeh, M., **Soufizadeh, P.**, et al. (2024)
+Modarres Tonekabony, S. H., Soufizadeh, P., & Molazem, M. (2026)
 
-*Eltiam — In Persian*
+Veterinary Radiology & Ultrasound
 
-[![DOI](https://img.shields.io/badge/DOI-10.61186%2Feltiamj.10.2.7-087F8C?style=flat-square)](https://doi.org/10.61186/eltiamj.10.2.7)
+
+
+03 — Applications and Considerations of Artificial Intelligence in Veterinary Sciences: A Narrative Review
+
+Akbarein, H., Taaghi, M. H., Mohebbi, M., & Soufizadeh, P. (2025)
+
+Veterinary Medicine and Science
+
+
+
+04 — An Overview of Artificial Intelligence Applications in Prediction and Diagnosis of Diseases Occurrence in Veterinary Medicine: Challenges and Techniques
+
+Bashizadeh, M., Soufizadeh, P., et al. (2024)
+
+Eltiam — In Persian
+
+
 
 <details>
 <summary><b>Other Biomedical Publications</b></summary>
 
 <br>
 
-- **Soufizadeh, P.**, et al. (2025). Preventing the rejection of skin allografts by immunomodulatory and regenerative effects of exosomes derived from bone marrow mesenchymal stem cells in mice. *Iranian Journal of Basic Medical Sciences*. [DOI](https://doi.org/10.22038/ijbms.2025.82564.17841)
+Soufizadeh, P., et al. (2025). Preventing the rejection of skin allografts by immunomodulatory and regenerative effects of exosomes derived from bone marrow mesenchymal stem cells in mice. Iranian Journal of Basic Medical Sciences. DOI
 
-- **Soufizadeh, P.**, Mansouri, V., & Ahmadbeigi, N. (2024). A review of animal models utilized in preclinical studies of approved gene therapy products: Trends and insights. *Laboratory Animal Research*. [DOI](https://doi.org/10.1186/s42826-024-00195-6)
+Soufizadeh, P., Mansouri, V., & Ahmadbeigi, N. (2024). A review of animal models utilized in preclinical studies of approved gene therapy products: Trends and insights. Laboratory Animal Research. DOI
 
-- Nikbakht Brujeni, G., Houshmand, P., & **Soufizadeh, P.** (2023). Bovine leukemia virus: A perspective insight into the infection and immunity. *Iranian Journal of Veterinary Research*. [DOI](https://doi.org/10.22099/IJVR.2023.48236.7023)
+Nikbakht Brujeni, G., Houshmand, P., & Soufizadeh, P. (2023). Bovine leukemia virus: A perspective insight into the infection and immunity. Iranian Journal of Veterinary Research. DOI
 
 </details>
 
 <br>
 
-[Explore my research and publication record on Google Scholar](https://scholar.google.com/citations?user=dDc8anoAAAAJ)
+Explore my research and publication record on Google Scholar
 
----
+Academic Background
 
-## Academic Background
+Qualification
 
-| Qualification | Institution | Period |
-|:---|:---|:---|
-| **Doctor of Veterinary Medicine** | University of Tehran | 2016–2023 |
-| **Data Science Specialization** | University of Tehran | 2022–2024 |
-| **Minor in Business Administration** | University of Tehran | 2018–2022 |
+Institution
 
-### Honors
+Period
 
-- Ranked first in DVM cohort — GPA: 3.86/4.00
-- Prof. Taghi Taghipour Bazargani Award — 2024
-- University of Tehran Scholarship for Academic Excellence — 2016–2023
+Doctor of Veterinary Medicine
 
----
+University of Tehran
 
-## Research & Professional Experience
+2016–2023
 
-| Position | Organization | Period |
-|:---|:---|:---|
-| **Technical Lead — Data Science** | University of Tehran, Small Animal Hospital | 2026–Present |
-| **Head of AI & Digital** | Al-Sulaymanyia Production Co. | 2025–Present |
-| **Co-Founder & Managing Partner** | Intellia Agency | 2024–2026 |
-| **Innovation & Acceleration Expert** | Hamava Innovation Factory | 2025 |
-| **Research Assistant** | Gene Therapy Research Center, TUMS | 2022–2024 |
-| **Volunteer Research Assistant** | Institute of Biomedical Research, University of Tehran | 2019–2023 |
+Data Science Specialization
 
----
+University of Tehran
 
-## Technical Expertise
+2022–2024
 
-### Machine Learning & Statistical Modelling
+Minor in Business Administration
+
+University of Tehran
+
+2018–2022
+
+Honors
+
+Ranked first in DVM cohort — GPA: 3.86/4.00
+
+Prof. Taghi Taghipour Bazargani Award — 2024
+
+University of Tehran Scholarship for Academic Excellence — 2016–2023
+
+Research & Professional Experience
+
+Position
+
+Organization
+
+Period
+
+Technical Lead — Data Science
+
+University of Tehran, Small Animal Hospital
+
+2026–Present
+
+Head of AI & Digital
+
+Al-Sulaymanyia Production Co.
+
+2025–Present
+
+Co-Founder & Managing Partner
+
+Intellia Agency
+
+2024–2026
+
+Innovation & Acceleration Expert
+
+Hamava Innovation Factory
+
+2025
+
+Research Assistant
+
+Gene Therapy Research Center, TUMS
+
+2022–2024
+
+Volunteer Research Assistant
+
+Institute of Biomedical Research, University of Tehran
+
+2019–2023
+
+Technical Expertise
+
+<details>
+<summary><b>Methods and tools</b></summary>
+
+Machine Learning & Statistical Modelling
 
 Clinical prediction modelling · Penalised regression · Gradient boosting · Ensemble learning · Association rule mining · Convolutional neural networks · Classification and regression
 
-### Exploratory Data Analysis & Biostatistics
+Exploratory Data Analysis & Biostatistics
 
 Data profiling · Descriptive statistics · Correlation analysis · Predictive Power Score · Non-parametric statistics · Data visualisation
 
-### Model Evaluation & Research Methodology
+Model Evaluation & Research Methodology
 
 Calibration · Discrimination · Decision-curve analysis · Bootstrap validation · Grouped cross-validation · TRIPOD reporting
 
-### Industrial Analytics
+Industrial Analytics
 
 Time-series forecasting · Hierarchical forecasting · Demand segmentation · Time-series clustering · Ensemble model selection
 
-### Agentic AI & Workflow Automation — Experimental
+Agentic AI & Workflow Automation — Experimental
 
 Multi-agent orchestration · Intent routing · Tool integration · Retrieval-augmented generation · Human-in-the-loop workflows
 
-### Programming & Analytical Tools
+Programming & Analytical Tools
 
-**Machine Learning & Data Science**
+Machine Learning & Data Science
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -216,7 +302,7 @@ Multi-agent orchestration · Intent routing · Tool integration · Retrieval-aug
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 </p>
 
-**Statistical Analysis & Data Exploration**
+Statistical Analysis & Data Exploration
 
 <p>
 <img src="https://img.shields.io/badge/IBM_SPSS-054ADA?style=flat-square" />
@@ -226,7 +312,7 @@ Multi-agent orchestration · Intent routing · Tool integration · Retrieval-aug
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
 </p>
 
-**AI Agents & Workflow Experimentation**
+AI Agents & Workflow Experimentation
 
 <p>
 <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
@@ -234,16 +320,16 @@ Multi-agent orchestration · Intent routing · Tool integration · Retrieval-aug
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
 
-**Version Control & Development**
+Version Control & Development
 
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
 
----
+</details>
 
-## Academic Service
+Academic Service
 
 <details>
 <summary><b>Peer Reviewing</b></summary>
@@ -252,9 +338,11 @@ Multi-agent orchestration · Intent routing · Tool integration · Retrieval-aug
 
 Ad hoc peer reviewer for:
 
-- Veterinary Research Communications — Springer Nature
-- Transplantation Proceedings — Elsevier
-- Veterinary Medicine and Science — Wiley
+Veterinary Research Communications — Springer Nature
+
+Transplantation Proceedings — Elsevier
+
+Veterinary Medicine and Science — Wiley
 
 </details>
 
@@ -263,21 +351,19 @@ Ad hoc peer reviewer for:
 
 <br>
 
-- **2025** — From Concept to Reality: A Step-by-Step Guide to AI Research Projects in Veterinary Medicine. University of Tehran.
-- **2024** — Exploring the Intersection of Data Science in Medical Science. Tehran University of Medical Sciences.
-- **2023** — Data Science in Veterinary Medicine: Applications and Challenges. Ferdowsi University of Mashhad.
+2025 — From Concept to Reality: A Step-by-Step Guide to AI Research Projects in Veterinary Medicine. University of Tehran.
+
+2024 — Exploring the Intersection of Data Science in Medical Science. Tehran University of Medical Sciences.
+
+2023 — Data Science in Veterinary Medicine: Applications and Challenges. Ferdowsi University of Mashhad.
 
 </details>
 
----
+Research collaboration enquiries
 
-## Research Collaboration
+I welcome collaborations on the predictive value of routine laboratory tests, veterinary imaging and external validation of clinical models.
 
-I welcome academic and professional collaborations in clinical data science, healthcare AI, veterinary medicine, One Health and applied artificial intelligence.
-
-My primary research interest is the development of interpretable and clinically meaningful predictive models from routinely collected diagnostic and clinical information.
-
-> **Research integrity and confidentiality:** Public repositories contain selected research and technical implementations. Confidential clinical and farm datasets, unpublished research findings, trained model artifacts and proprietary commercial information are intentionally excluded where applicable. Exploratory projects are not presented as clinically validated or production-ready systems. AI-assisted development is disclosed where relevant. Please contact me for further information.
+Data access — My public repositories exclude confidential clinical records, private farm datasets and proprietary business data.
 
 <div align="center">
 
